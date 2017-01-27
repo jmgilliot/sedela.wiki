@@ -16,6 +16,6 @@
 - Identification pour savoir ds quelle mesure on peut accéder aux comptes (vue par rôles)
 - Publication : blog, cv, import et export - avec CSS propre
 - Prise de notes : sélection multiples et tags ;  (ex : storify)
-- Stocker et récupérer Badges 
+- Stocker et récupérer Badges (ajout de commentaires, description + tags)
 
 
