@@ -9,7 +9,6 @@
 
 
 
-
 # **Futur**
 
 - Formulaire :  Liste de formulaires, tagger les formulaires
@@ -17,6 +16,6 @@
 - Identification pour savoir ds quelle mesure on peut accéder aux comptes (vue par rôles)
 - Publication : blog, cv, import et export - avec CSS propre
 - Prise de notes : sélection multiples et tags ;  (ex : storify)
-- 
+- Stocker et récupérer Badges 
 
 
