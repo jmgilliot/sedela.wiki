@@ -12,7 +12,7 @@
 # **Futur**
 
 - Formulaire :  Liste de formulaires, tagger les formulaires
-- Stocker des documents ou des URL avec titres, descriptions et tags (compétences par ex projet...) ; pouvoir commenter ces documents
+- Stocker des documents ou des URL avec titres, descriptions et tags (compétences par ex projet...) ; pouvoir commenter ces documents.
 - Identification pour savoir ds quelle mesure on peut accéder aux comptes (vue par rôles)
 - Publication : blog, cv, import et export - avec CSS propre
 - Prise de notes : sélection multiples et tags ;  (ex : storify)
