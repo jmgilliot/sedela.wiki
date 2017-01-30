@@ -1,6 +1,6 @@
 # **En cours**
 
-
+- Formulaire :  Liste de formulaires, tagguer les formulaires
 
 
 
@@ -11,7 +11,7 @@
 
 # **Futur*** 
 
-- Formulaire :  Liste de formulaires, tagguer les formulaires
+
 - Stocker des documents ou des URL avec titres, descriptions et tags (compétences par ex projet...) ; pouvoir commenter ces documents
 - Prise de notes : sélection multiples et tags ;  (ex : storify)
 - filtrage par tags multiples 
