@@ -1,0 +1,1 @@
+Bienvenue sur le wiki de l'application Cozy Portfolio. Une première version de cette application a été développée dans le cadre d'un projet de troisième année à TELECOM Bretagne à Brest en 2016, et reprise par d'autres étudiants de troisième année en 2017 sous l'encadrement de Jean-Marie GILLIOT.
