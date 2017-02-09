@@ -14,7 +14,7 @@ cozy-dev module NodeJS installé de manière globale
 
 Vous pouvez récupérer le répertoire git (ou votre fork) en local grâce en utilisant git clone. Par exemple pour récupérer le répertoire de Cozy Portfolio (dans un dossier nommé "cozy-portfolio"), voici la commande complète :
 
-$ git clone https://github.com/CPatchane/cozy-portfolio.git
+$ git clone https://github.com/jmgilliot/sedela.git
 Puis il faut se placer dans le dossier correspondant, configurer et installer les dépendances de l'application via npm (installé normalement avec NodeJS) avec la commande suivante :
 
 $ cd cozy-portfolio
